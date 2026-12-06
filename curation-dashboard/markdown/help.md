@@ -55,8 +55,8 @@ The next two tables show the criteria on which the scoring is based on as well a
 |----------------|-------------------------------------------------------------------------------------------------|------------|-----------------|
 | File           | Valid file? ¹                                                                                   | {0, 1}     |                 |
 |                | **File**                                                                                        |            | **{0, 1}**      |
-| Header         | Valid schema location from attribute “schemaLocation” OR “noNamespaceSchemaLocation” available? | {0, 1}     |                 |
-| Header         | MdProfile available and valid (against regular expression)?                                     | {0, 1}     |                 |
+| Header         | Valid profile ID in last token of attribute “schemaLocation” OR “noNamespaceSchemaLocation”? | {0, 1}     |                 |
+| Header         | Valid Profile ID in element mdProfile?                                     | {0, 1}     |                 |
 | Header         | MdCollectionDisplayName available?                                                              | {0, 1}     |                 |
 | Header         | MdSelfLink available?                                                                           | {0, 1}     |                 |
 | Header         | MdSelfLink unique? (only scored on collection level)                                            | {0, 1}     |                 |
